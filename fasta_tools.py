@@ -27,3 +27,8 @@ def read_fasta(filepath):
             print(f"Warning: {name} contains characters other than A, C, G, T.")
 
     return sequences
+
+# Test call
+if __name__ == "__main__":
+    test_sequences = read_fasta("sequences.fasta")
+    print("Loaded sequences:", list(test_sequences.keys()))
